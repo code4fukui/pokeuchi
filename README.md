@@ -1,18 +1,21 @@
 # pokeuchi
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A Japanese-style text input system for the number keypad.
+pokeuchi for tenkey
 
-## Demo
-[Live demo](https://code4fukui.github.io/pokeuchi/)
+**Live demo**: https://code4fukui.github.io/pokeuchi/
 
-## Features
-- Input Japanese characters using the number keypad
-- Displays a visual map of the character layout
-- Supports Backspace and Enter keys
+## Technology Stack
 
-## Usage
-To use, simply type on your keyboard and the corresponding Japanese characters will be displayed in the text area.
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/pokeuchi/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.

@@ -4,7 +4,6 @@
 A Japanese-style text input system for the number keypad.
 
 ## Demo
-[Live demo](https://code4fukui.github.io/pokeuchi/)
 
 ## Features
 - Input Japanese characters using the number keypad
